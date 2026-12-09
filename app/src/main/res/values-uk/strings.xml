@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Очистити все</string>
+    <string name="shortcut_label">Очистити все</string>
+    <string name="lock_shortcut_label">Заблокувати екран</string>
+    <string name="shutdown_shortcut_label">Вимкнути телефон</string>
+    <string name="accessibility_service_label">Очистити все (без Root)</string>
+    <string name="accessibility_service_description">Дозволяє одним дотиком очищати останні додатки, блокувати екран та відкривати меню вимкнення (потрібно лише якщо немає Root).</string>
+
+    <string name="header_subtitle">Ярлики для швидкого закриття вікон, блокування й вимкнення (дзвінки Telegram/Viber зберігаються)</string>
+    <string name="btn_pin_clear">📌 Ярлик «Очистити все» на екран</string>
+    <string name="btn_pin_lock">📌 Ярлик «Заблокувати екран» на екран</string>
+    <string name="btn_pin_shutdown">📌 Ярлик «Вимкнути телефон» на екран</string>
+    <string name="btn_test_clear">▶ Перевірити зараз (очистити всі завдання)</string>
+
+    <string name="card_root_title">Режим 1: Root (рекомендовано)</string>
+    <string name="card_root_checking">Перевірка…</string>
+    <string name="card_root_checking_now">Перевірка Root…</string>
+    <string name="card_root_ok">✅ Root-доступ є (миттєве очищення активне)</string>
+    <string name="card_root_missing">⚪ Root не надано або відсутній</string>
+    <string name="btn_check_root">Перевірити / Видати Root-доступ</string>
+    <string name="toast_root_ok">Root-доступ підтверджено!</string>
+    <string name="toast_root_fail">Root-доступ не отримано</string>
+
+    <string name="card_acc_title">Режим 2: Служба доступності (без Root)</string>
+    <string name="card_acc_enabled">✅ Увімкнено (готово до роботи)</string>
+    <string name="card_acc_disabled">⚪ Вимкнено (потрібно лише якщо немає Root)</string>
+    <string name="btn_open_acc">Відкрити Спеціальні можливості</string>
+    <string name="toast_open_acc_fallback">Відкрийте Налаштування → Спеціальні можливості</string>
+    <string name="footer_hint">Якщо Root-доступ надано — Службу доступності вмикати не потрібно. Додаток автоматично використовує Root, а Служба доступності слугує запасним варіантом для телефонів без Root.</string>
+
+    <string name="toast_cleared_count">Очищено завдань: %1$d</string>
+    <string name="toast_already_clear">Усі завдання вже очищено</string>
+    <string name="toast_clearing_acc">Очищаю всі завдання…</string>
+    <string name="toast_need_setup">Немає Root і вимкнена Служба доступності. Відкрийте «Очистити все» для налаштування.</string>
+    <string name="toast_lock_failed">Не вдалося заблокувати екран. Перевірте Root або Службу доступності.</string>
+    <string name="toast_shutdown_failed">Не вдалося вимкнути телефон. Перевірте Root або Службу доступності.</string>
+
+    <string name="dialog_shutdown_title">Вимкнути телефон?</string>
+    <string name="dialog_shutdown_no">НІ, СКАСУВАТИ</string>
+    <string name="dialog_shutdown_yes">ТАК, ВИМКНУТИ</string>
+
+    <string name="toast_pin_unsupported">Ваш лаунчер не підтримує додавання ярликів</string>
+    <string name="toast_pin_sent">Запит на ярлик «%1$s» надіслано до лаунчера</string>
+</resources>

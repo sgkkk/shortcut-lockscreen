@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clear All</string>
+    <string name="shortcut_label">Clear All</string>
+    <string name="lock_shortcut_label">Lock Screen</string>
+    <string name="shutdown_shortcut_label">Power Off</string>
+    <string name="accessibility_service_label">Clear All (No-Root)</string>
+    <string name="accessibility_service_description">Allows one-tap clearing of recent tasks, locking the screen, and opening the power menu (only needed without Root).</string>
+
+    <string name="header_subtitle">One-tap shortcuts for closing apps, locking, and power off (Telegram/Viber calls keep working)</string>
+    <string name="btn_pin_clear">📌 Pin “Clear All” shortcut</string>
+    <string name="btn_pin_lock">📌 Pin “Lock Screen” shortcut</string>
+    <string name="btn_pin_shutdown">📌 Pin “Power Off” shortcut</string>
+    <string name="btn_test_clear">▶ Test now (clear all recent tasks)</string>
+
+    <string name="card_root_title">Mode 1: Root (recommended)</string>
+    <string name="card_root_checking">Checking…</string>
+    <string name="card_root_checking_now">Checking Root…</string>
+    <string name="card_root_ok">✅ Root granted (instant mode active)</string>
+    <string name="card_root_missing">⚪ Root not granted or unavailable</string>
+    <string name="btn_check_root">Check / Grant Root access</string>
+    <string name="toast_root_ok">Root access confirmed!</string>
+    <string name="toast_root_fail">Root access not granted</string>
+
+    <string name="card_acc_title">Mode 2: Accessibility Service (without Root)</string>
+    <string name="card_acc_enabled">✅ Enabled (ready)</string>
+    <string name="card_acc_disabled">⚪ Disabled (only needed without Root)</string>
+    <string name="btn_open_acc">Open Accessibility Settings</string>
+    <string name="toast_open_acc_fallback">Open Settings → Accessibility</string>
+    <string name="footer_hint">If Root access is granted, you do not need to enable Accessibility Service. The app uses Root automatically and falls back to Accessibility on non-rooted devices.</string>
+
+    <string name="toast_cleared_count">Cleared tasks: %1$d</string>
+    <string name="toast_already_clear">All tasks are already cleared</string>
+    <string name="toast_clearing_acc">Clearing all tasks…</string>
+    <string name="toast_need_setup">No Root and Accessibility is off. Open “Clear All” to set up.</string>
+    <string name="toast_lock_failed">Could not lock screen. Check Root or Accessibility.</string>
+    <string name="toast_shutdown_failed">Could not power off. Check Root or Accessibility.</string>
+
+    <string name="dialog_shutdown_title">Power off phone?</string>
+    <string name="dialog_shutdown_no">NO, CANCEL</string>
+    <string name="dialog_shutdown_yes">YES, POWER OFF</string>
+
+    <string name="toast_pin_unsupported">Your launcher does not support pinned shortcuts</string>
+    <string name="toast_pin_sent">Shortcut request for “%1$s” sent to launcher</string>
+</resources>
